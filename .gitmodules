@@ -1,0 +1,3 @@
+[submodule "vendor/dragon-palm"]
+	path = vendor/dragon-palm
+	url = https://github.com/0xe25f/dragon-palm.git

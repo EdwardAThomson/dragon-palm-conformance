@@ -1,0 +1,10 @@
+{
+  "name": "dragon-palm-conformance",
+  "version": "1.0.0",
+  "description": "Headless conformance and behaviour test suite for the Dragon Palm fantasy console.",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  }
+}
